@@ -9,9 +9,9 @@
   "beschrijvingen": {
     "en": "Dutch road signs, yellow number plates, traffic lights, police and ambulance, and the open data to build a city yourself."
   },
-  "versie": "1.0.1",
+  "versie": "1.0.2",
   "engineMin": "2.6.0",
-  "engineMax": "2.6.2",
+  "engineMax": "2.6.3",
   "maker": {
     "naam": "jwhengeveld"
   },
@@ -23,6 +23,7 @@
   },
   "bronvermelding": [
     "Verkeersborden: RVV 1990 en NDW, open data",
+    "Snelwegen: Rijkswaterstaat, Kerngis droog en Nationaal Wegenbestand, CC0",
     "Automix: RDW Open Data, Gekentekende voertuigen (CC0)"
   ],
   "code": {

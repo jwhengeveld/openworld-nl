@@ -5,7 +5,7 @@ Nederlandse borden, gele kentekens, verkeerslichten, politie en ambulance, en de
 
 [![Gebruik dit land](knop.svg)](https://jwhengeveld.github.io/openworld-engine/spel/?pakket=jwhengeveld/openworld-nl)
 
-Versie 1.0.1, 36 kB. Gemaakt door jwhengeveld voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Versie 1.0.2, 36 kB. Gemaakt door jwhengeveld voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ## Spelen
 
@@ -37,6 +37,7 @@ Meer hierover: [het formaat van een pakket](https://github.com/jwhengeveld/openw
 ## Bronnen en licentie
 
 - Verkeersborden: RVV 1990 en NDW, open data
+- Snelwegen: Rijkswaterstaat, Kerngis droog en Nationaal Wegenbestand, CC0
 - Automix: RDW Open Data, Gekentekende voertuigen (CC0)
 
 - gegevens: zie bronvermelding
@@ -51,7 +52,7 @@ Zie ook `LICENSE`. Kaartgegevens houden de licentie van hun bron.
 
 Dutch road signs, yellow number plates, traffic lights, police and ambulance, and the open data to build a city yourself.
 
-Version 1.0.1, 36 kB. Made by jwhengeveld for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Version 1.0.2, 36 kB. Made by jwhengeveld for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ### Playing
 
