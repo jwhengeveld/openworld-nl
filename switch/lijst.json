@@ -1,0 +1,23 @@
+{
+  "formaat": 1,
+  "id": "land-nl",
+  "versie": "1.0.1",
+  "doet": {
+    "rijdt": "rechts",
+    "kenteken": [
+      239,
+      196,
+      39
+    ],
+    "politie": [
+      244,
+      245,
+      246
+    ],
+    "streep": [
+      11,
+      63,
+      158
+    ]
+  }
+}
