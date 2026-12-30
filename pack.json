@@ -1,0 +1,43 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jwhengeveld/openworld-engine/main/docs/schema/pack-2.schema.json",
+  "formaat": 2,
+  "soort": "land",
+  "id": "land-nl",
+  "naam": "Nederland",
+  "regio": "NL",
+  "beschrijving": "Nederlandse borden, gele kentekens, verkeerslichten, politie en ambulance, en de open gegevens om er zelf een stad te bouwen.",
+  "beschrijvingen": {
+    "en": "Dutch road signs, yellow number plates, traffic lights, police and ambulance, and the open data to build a city yourself."
+  },
+  "versie": "1.0.0",
+  "engineMin": "2.6.0",
+  "engineMax": "2.6.0",
+  "maker": {
+    "naam": "jwhengeveld"
+  },
+  "repository": "https://github.com/jwhengeveld/openworld-nl",
+  "licentie": {
+    "gegevens": "zie bronvermelding",
+    "code": "zie LICENSE",
+    "beelden": "zie LICENSE"
+  },
+  "bronvermelding": [
+    "Verkeersborden: RVV 1990 en NDW, open data",
+    "Automix: RDW Open Data, Gekentekende voertuigen (CC0)"
+  ],
+  "code": {
+    "ingang": [
+      "land.js"
+    ]
+  },
+  "extra": {},
+  "aantalBestanden": 5,
+  "totaalBytes": 36355,
+  "bestanden": [
+    { "pad": "ambulance.js", "grootte": 3376, "hash": "ce1bdba50804c52a05008f532b9c39dc689e857c3d2a7e555277cbb9fcaae78f" },
+    { "pad": "automix.js", "grootte": 905, "hash": "05b2a198449574c9e94e8462704602fa27bded0b6cbca2b22be53f5a844df030" },
+    { "pad": "borden.js", "grootte": 28666, "hash": "d9c3c7fc6f748ed2d61deb8ba878e532e9383ae0b1258d7b8ece2201098370f0" },
+    { "pad": "land.js", "grootte": 756, "hash": "bcaf5bc61a6a02d5ec709ab36e907b939e846aa87777db760e66827c28767519" },
+    { "pad": "politie.js", "grootte": 2652, "hash": "f02a8bc0b41cb064de6e7525024ad911bd361f88e808b46d1b927ef67d40c5ae" }
+  ]
+}
