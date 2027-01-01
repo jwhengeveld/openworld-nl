@@ -6,18 +6,18 @@
 <title>Nederland</title>
 <style>body{font:17px/1.6 system-ui,sans-serif;max-width:38rem;margin:3rem auto;padding:0 1.2rem;color:#0c2350}a{color:#0b3f9e}code{background:#eef1f6;padding:.1em .35em;border-radius:3px;overflow-wrap:anywhere}</style>
 <h1>Nederland</h1>
-<p>Nederlandse borden, gele kentekens, verkeerslichten, politie en ambulance, en de open gegevens om er zelf een stad te bouwen.</p>
+<p>Nederlandse borden, gele kentekens, verkeerslichten, politie, ambulance, baksteengevels, snelwegen, treinkleurstijlen en 19 herbruikbare NL4D 3D-modellen (SNG, VIRM, ICM, ICNG, GTL8, bus, infra en auto's).</p>
 <p><a id="speel" href="https://jwhengeveld.github.io/openworld-engine/spel/?pakket=jwhengeveld/openworld-nl"><img src="knop.svg" width="232" height="44" alt="Gebruik dit land"></a></p>
-<p>Dit is een landpakket voor de <a href="https://github.com/jwhengeveld/openworld-engine">Openworld Engine</a>: versie 1.0.2, 36 kB, van jwhengeveld.</p>
+<p>Dit is een landpakket voor de <a href="https://github.com/jwhengeveld/openworld-engine">Openworld Engine</a>: versie 1.1.0, 13 MB, van jwhengeveld.</p>
 <p>In een andere versie van het spel vul je bij Instellingen dit adres in: <code id="adres">pack.json</code></p>
 <h2>Hoe dit met de engine werkt</h2>
 <p>Deze repository bevat alleen het landpakket. Het spel zelf, de Openworld Engine, staat ergens anders en verandert hier niet door.</p>
 <p>In <code>pack.json</code> staat van elk bestand de grootte en een controlegetal (SHA-256). Het spel leest eerst die lijst en haalt daarna alleen op wat het nog niet heeft. Elk bestand wordt nagekeken en dan op het apparaat van de speler bewaard. Er zit geen server tussen: de bestanden komen rechtstreeks van hier.</p>
 <p>Staat er in <code>pack.json</code> een hoger nummer bij <code>versie</code>, dan biedt het spel de nieuwe versie aan wie dit pakket al heeft. Alleen de bestanden die veranderd zijn worden opnieuw opgehaald.</p>
-<p><code>engineMin</code> (hier 2.6.0) is de laagste versie van de engine waarmee dit werkt. Een ouder spel weigert het pakket en zegt waarom.</p>
+<p><code>engineMin</code> (hier 2.9.0) is de laagste versie van de engine waarmee dit werkt. Een ouder spel weigert het pakket en zegt waarom.</p>
 <p>Iedereen kan dit pakket toevoegen door in het spel <code>jwhengeveld/openworld-nl</code> in te vullen. In de lijst van goedgekeurde steden en spellen, die het spel zelf laat zien, komt het pas als de maker van de engine het in <code>aanbod.json</code> van de engine zet.</p>
 <p>Meer hierover: <a href="https://github.com/jwhengeveld/openworld-engine/blob/main/docs/STADSPAKKET.md">het formaat van een pakket</a> en <a href="https://github.com/jwhengeveld/openworld-engine/blob/main/docs/AANBOD.md">het aanbod</a>.</p>
 <h2>Bronnen</h2>
-<ul><li>Verkeersborden: RVV 1990 en NDW, open data</li><li>Snelwegen: Rijkswaterstaat, Kerngis droog en Nationaal Wegenbestand, CC0</li><li>Automix: RDW Open Data, Gekentekende voertuigen (CC0)</li></ul>
+<ul><li>Verkeersborden: RVV 1990 en NDW, open data</li><li>Snelwegen: Rijkswaterstaat, Kerngis droog en Nationaal Wegenbestand, CC0</li><li>Automix: RDW Open Data, Gekentekende voertuigen (CC0)</li><li>3D-modellen (modellen/): NL4D, Sebastiaan Willemsen, https://www.nl4d.nl/ (CC BY 4.0)</li></ul>
 <script>document.getElementById('adres').textContent = new URL('pack.json', location.href).href;</script>
 </html>

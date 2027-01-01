@@ -5,13 +5,13 @@
   "id": "land-nl",
   "naam": "Nederland",
   "regio": "NL",
-  "beschrijving": "Nederlandse borden, gele kentekens, verkeerslichten, politie en ambulance, en de open gegevens om er zelf een stad te bouwen.",
+  "beschrijving": "Nederlandse borden, gele kentekens, verkeerslichten, politie, ambulance, baksteengevels, snelwegen, treinkleurstijlen en 19 herbruikbare NL4D 3D-modellen (SNG, VIRM, ICM, ICNG, GTL8, bus, infra en auto's).",
   "beschrijvingen": {
-    "en": "Dutch road signs, yellow number plates, traffic lights, police and ambulance, and the open data to build a city yourself."
+    "en": "Dutch road signs, yellow number plates, traffic lights, police, ambulance, brick facade palette, motorways, train liveries and 19 reusable NL4D 3D models (SNG, VIRM, ICM, ICNG, GTL8, bus, rail infra and cars)."
   },
-  "versie": "1.0.2",
-  "engineMin": "2.6.0",
-  "engineMax": "2.6.3",
+  "versie": "1.1.0",
+  "engineMin": "2.9.0",
+  "engineMax": "2.9.0",
   "maker": {
     "naam": "jwhengeveld"
   },
@@ -24,7 +24,8 @@
   "bronvermelding": [
     "Verkeersborden: RVV 1990 en NDW, open data",
     "Snelwegen: Rijkswaterstaat, Kerngis droog en Nationaal Wegenbestand, CC0",
-    "Automix: RDW Open Data, Gekentekende voertuigen (CC0)"
+    "Automix: RDW Open Data, Gekentekende voertuigen (CC0)",
+    "3D-modellen (modellen/): NL4D, Sebastiaan Willemsen, https://www.nl4d.nl/ (CC BY 4.0)"
   ],
   "code": {
     "ingang": [
@@ -32,13 +33,38 @@
     ]
   },
   "extra": {},
-  "aantalBestanden": 5,
-  "totaalBytes": 36355,
+  "aantalBestanden": 30,
+  "totaalBytes": 13163842,
   "bestanden": [
     { "pad": "ambulance.js", "grootte": 3376, "hash": "ce1bdba50804c52a05008f532b9c39dc689e857c3d2a7e555277cbb9fcaae78f" },
     { "pad": "automix.js", "grootte": 905, "hash": "05b2a198449574c9e94e8462704602fa27bded0b6cbca2b22be53f5a844df030" },
     { "pad": "borden.js", "grootte": 28666, "hash": "d9c3c7fc6f748ed2d61deb8ba878e532e9383ae0b1258d7b8ece2201098370f0" },
-    { "pad": "land.js", "grootte": 756, "hash": "bcaf5bc61a6a02d5ec709ab36e907b939e846aa87777db760e66827c28767519" },
-    { "pad": "politie.js", "grootte": 2652, "hash": "f02a8bc0b41cb064de6e7525024ad911bd361f88e808b46d1b927ef67d40c5ae" }
+    { "pad": "gevels.js", "grootte": 504, "hash": "4b16d311802db49ace1d7068454eb4681433bc956a586a7a9ba836d83e699b19" },
+    { "pad": "kenteken.js", "grootte": 221, "hash": "aa35cbb89a6853c3882b4721e8dea3ca9334762d306520bf096887be803ceacf" },
+    { "pad": "land.js", "grootte": 885, "hash": "c0d9dde21469953275cc9590bccf9dc557e64a054bfc9b2a2e1109d0d2edb526" },
+    { "pad": "modellen.js", "grootte": 1328, "hash": "c31883fdad1765a5ffb3ac5656f0fb86131a1a32230b5482001e2266ae6670b5" },
+    { "pad": "modellen/LICENTIE-NL4D.txt", "grootte": 764, "hash": "7df8539a3982664386c72988f6fbfb1786fb8ce374bc0f1e706f7cf247e03e69" },
+    { "pad": "modellen/bussen/bus-solaris-18t-rrreis.glb", "grootte": 360120, "hash": "3de4aa4df056410a37b940f4e987a0b87ea87c065259c8a7ee1d07b4850ed182" },
+    { "pad": "modellen/infra/railway-mast-tension.glb", "grootte": 555156, "hash": "025317b8bc07a43c0aaac0df6fe8ae76d7d9c7c8fc7d97c86245fdb9c3162e04" },
+    { "pad": "modellen/infra/railway-portal.glb", "grootte": 266096, "hash": "32279e2f884def0e23126dc6e4e8e079b3462313ceeece78a3a1554640afdd71" },
+    { "pad": "modellen/infra/railway-signal.glb", "grootte": 220928, "hash": "b9ce2c12178ceaa36ce8edd65e40f81f8f4e0a2394d0249d31f39ac0d34ad5b7" },
+    { "pad": "modellen/infra/road-guard-rail.glb", "grootte": 2307784, "hash": "0deaf8c15c6d093d3b076c29629262574e909ab222d6dbd918ea9111505c0b9b" },
+    { "pad": "modellen/infra/street-lamp-led-6m.glb", "grootte": 342628, "hash": "ae9ab02b2e37c237fc5aec7d5e4e2c5878b215db1012ae8b16cb2fef943e3add" },
+    { "pad": "modellen/treinen/train-gtl8.glb", "grootte": 465376, "hash": "448d368e3cc9839074654b811088b6d99d895d0e31d68f850cc435f75c2790e8" },
+    { "pad": "modellen/treinen/train-icm.glb", "grootte": 470676, "hash": "10c6869afd82735ea23b2d1a82505a07fd2c9e27ab58500c3d2136619a8c40f9" },
+    { "pad": "modellen/treinen/train-icng.glb", "grootte": 507060, "hash": "07dc17feadb1e7c73af2e577b104f0127a34492244694465b6dc770cd58d5ed3" },
+    { "pad": "modellen/treinen/train-sng.glb", "grootte": 518148, "hash": "6ad8af75d3b72f0fef2da234db215a7e83ad1d765a208aded11891bb611bed6f" },
+    { "pad": "modellen/treinen/train-virm.glb", "grootte": 643708, "hash": "89ac6cea293f6062036e80ba2e10c8e8c94b1634b17b51f27f05279d9a50edda" },
+    { "pad": "modellen/voertuigen/car-city.glb", "grootte": 754652, "hash": "ca6a721c3634151b2fa4b1817d2bef40774ddcbfec92ce37472b603b907a5d8f" },
+    { "pad": "modellen/voertuigen/car-estate.glb", "grootte": 788184, "hash": "aa5fa61dd1b29b4c29117b9a28dba6ff751baed0af6c33039eb27e6eeb1608f4" },
+    { "pad": "modellen/voertuigen/car-hatchback.glb", "grootte": 755032, "hash": "12d30ed15f71158d7813d82748988f0d9c66f5b55b7eca56f2a7c795ca8cbf13" },
+    { "pad": "modellen/voertuigen/car-sedan.glb", "grootte": 752736, "hash": "4319ba9f073f3eb9f90f72308cb3730e94dba7a013b85ce17595fed5dce5d743" },
+    { "pad": "modellen/voertuigen/car-suv.glb", "grootte": 778032, "hash": "a5c7ed0f84cfa24d32b631a21d344f40dded585148e412d3659e8da4949790cd" },
+    { "pad": "modellen/voertuigen/truck-box.glb", "grootte": 839724, "hash": "c94e2f5d82f236a62bf6733d74b3966266a38032164b6a8a127c933b4c80132a" },
+    { "pad": "modellen/voertuigen/truck-semi-trailer.glb", "grootte": 1036300, "hash": "1af1a06f1aa9044d816e3787ed9127e887c6e4bf505a95cbe3ba12cd6256a110" },
+    { "pad": "modellen/voertuigen/van-delivery.glb", "grootte": 761360, "hash": "7dcc0db1dcd0caee219f51bf838ef8a7d2d7c27f12799650b4bf6d05cf8c6220" },
+    { "pad": "politie.js", "grootte": 2652, "hash": "f02a8bc0b41cb064de6e7525024ad911bd361f88e808b46d1b927ef67d40c5ae" },
+    { "pad": "snelwegen.js", "grootte": 380, "hash": "8fdb8b1fb6ee63ecd8803d5f88d0d052352353f7011e1c73156a9412eb2ca4a9" },
+    { "pad": "treinen.js", "grootte": 461, "hash": "6c18a9d49d9669dc893e03371f09a313747b2d33c68a3f07eeb7912e88edd682" }
   ]
 }

@@ -1,0 +1,14 @@
+NL4D 3D-modellen (CC BY 4.0)
+=============================
+Maker: Sebastiaan Willemsen / NL4D
+Bron: https://www.nl4d.nl/
+Licentie: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Opgenomen modellen (normal/far GLB 2.0-versies zonder compressie):
+- Treinen: train-sng, train-virm, train-icm, train-icng, train-gtl8
+- Bus: bus-solaris-18t-rrreis
+- Infrastructuur: railway-signal, railway-portal, railway-mast-tension, street-lamp-led-6m, road-guard-rail
+- Voertuigen: car-city, car-estate, car-hatchback, car-sedan, car-suv, van-delivery, truck-box, truck-semi-trailer
+
+Deze modellen zijn eigendom van hun respectievelijke maker en mogen vrij worden hergebruikt en aangepast met bovenstaande naamsvermelding.

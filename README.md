@@ -1,11 +1,11 @@
 <!-- gemaakt met uitgeven; haal deze regel weg als je het zelf wilt bijhouden -->
 # Nederland
 
-Nederlandse borden, gele kentekens, verkeerslichten, politie en ambulance, en de open gegevens om er zelf een stad te bouwen.
+Nederlandse borden, gele kentekens, verkeerslichten, politie, ambulance, baksteengevels, snelwegen, treinkleurstijlen en 19 herbruikbare NL4D 3D-modellen (SNG, VIRM, ICM, ICNG, GTL8, bus, infra en auto's).
 
 [![Gebruik dit land](knop.svg)](https://jwhengeveld.github.io/openworld-engine/spel/?pakket=jwhengeveld/openworld-nl)
 
-Versie 1.0.2, 36 kB. Gemaakt door jwhengeveld voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Versie 1.1.0, 13 MB. Gemaakt door jwhengeveld voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ## Spelen
 
@@ -21,7 +21,7 @@ In `pack.json` staat van elk bestand de grootte en een controlegetal (SHA-256). 
 
 Staat er in `pack.json` een hoger nummer bij `versie`, dan biedt het spel de nieuwe versie aan wie dit pakket al heeft. Alleen de bestanden die veranderd zijn worden opnieuw opgehaald.
 
-`engineMin` (hier 2.6.0) is de laagste versie van de engine waarmee dit werkt. Een ouder spel weigert het pakket en zegt waarom.
+`engineMin` (hier 2.9.0) is de laagste versie van de engine waarmee dit werkt. Een ouder spel weigert het pakket en zegt waarom.
 
 Iedereen kan dit pakket toevoegen door in het spel `jwhengeveld/openworld-nl` in te vullen. In de lijst van goedgekeurde steden en spellen, die het spel zelf laat zien, komt het pas als de maker van de engine het in `aanbod.json` van de engine zet.
 
@@ -39,6 +39,7 @@ Meer hierover: [het formaat van een pakket](https://github.com/jwhengeveld/openw
 - Verkeersborden: RVV 1990 en NDW, open data
 - Snelwegen: Rijkswaterstaat, Kerngis droog en Nationaal Wegenbestand, CC0
 - Automix: RDW Open Data, Gekentekende voertuigen (CC0)
+- 3D-modellen (modellen/): NL4D, Sebastiaan Willemsen, https://www.nl4d.nl/ (CC BY 4.0)
 
 - gegevens: zie bronvermelding
 - code: zie LICENSE
@@ -50,9 +51,9 @@ Zie ook `LICENSE`. Kaartgegevens houden de licentie van hun bron.
 
 ## English
 
-Dutch road signs, yellow number plates, traffic lights, police and ambulance, and the open data to build a city yourself.
+Dutch road signs, yellow number plates, traffic lights, police, ambulance, brick facade palette, motorways, train liveries and 19 reusable NL4D 3D models (SNG, VIRM, ICM, ICNG, GTL8, bus, rail infra and cars).
 
-Version 1.0.2, 36 kB. Made by jwhengeveld for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Version 1.1.0, 13 MB. Made by jwhengeveld for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ### Playing
 
